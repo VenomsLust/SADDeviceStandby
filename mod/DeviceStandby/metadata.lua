@@ -6,12 +6,15 @@ return PlaceObj('ModDef', {
 	'id', "DeviceStandby",
 	'author', "VenomsLust",
 	'version_minor', 1,
-	'version', 1,
+	'version', 3,
 	'lua_revision', 233360,
 	'saved_with_revision', 373414,
 	'code', {
 		"Code/DeviceStandby.lua",
 	},
 	'has_options', true,
+	'saved', 1798162302,
+	'code_hash', 3550919742991898935,
+	'steam_id', "3862643675",
 	'TagGameplay', true,
 })
