@@ -44,6 +44,9 @@ in-game Mod Manager. It's safe to add to or remove from an existing save.
 Copy-Item -Recurse -Force "mod\DeviceStandby" "$env:APPDATA\Stranded - Alien Dawn\Mods\"
 ```
 
+The Workshop preview is `mod/DeviceStandby/Images/Preview.jpg` (1024×1024, under Steam's
+1 MB limit). Its full-size source is `art/preview-source.png`, which is not shipped.
+
 ## How it works
 
 The game already tracks whether a device is `active` (doing its job) as well as `working`
